@@ -1,5 +1,11 @@
 Welcome to the localization wiki!
 
+## Bb 
+* [[bā-hio̍h 覓鴞]]
+
+## Pp
+* [[pe̍h-tshiunn 白鯧]]
+
 Gâu-tsá 𠢕早！
 
 ## Tōng-sû 動詞
