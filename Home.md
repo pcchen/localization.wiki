@@ -1,10 +1,19 @@
 Welcome to the localization wiki!
 
-## Bb 
+[[Aa]] [[Bb]] [[NGng]] [[Pp]] [[Ss]] [[TSts]] 
+
+## A/a
+## B/b 
 * [[bā-hio̍h 覓鴞]]
 
-## Pp
+## M/m
+* [[muâ 鰻]]
+
+## P/p
 * [[pe̍h-tshiunn 白鯧]]
+
+## TSH/tsh
+* [[tshiah-tsang 赤鬃]]
 
 Gâu-tsá 𠢕早！
 
